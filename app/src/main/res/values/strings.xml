@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">VoicePilot</string>
+    <string name="tagline">Hands-Free Phone Control</string>
+
+    <!-- Navigation -->
+    <string name="nav_control">Control</string>
+    <string name="nav_routines">Routines</string>
+    <string name="nav_activity">Activity</string>
+
+    <!-- Control Screen -->
+    <string name="orb_idle_label">Tap to speak</string>
+    <string name="orb_idle_hint">Say any command or ask anything</string>
+    <string name="orb_listening_label">Listening…</string>
+    <string name="orb_thinking_label">Understanding…</string>
+    <string name="orb_executing_label">Executing…</string>
+    <string name="orb_speaking_label">Speaking…</string>
+    <string name="orb_error_label">Try again</string>
+    <string name="quick_command_placeholder">Type a command (e.g. timer 5 min)</string>
+    <string name="send_command">Run command</string>
+    <string name="try_saying">Try saying</string>
+    <string name="live_controls">Device controls</string>
+    <string name="flashlight">Flashlight</string>
+    <string name="volume">Volume</string>
+    <string name="battery">Battery</string>
+    <string name="clock">Time</string>
+    <string name="on_label">ON</string>
+    <string name="off_label">OFF</string>
+    <string name="charging_label">Charging</string>
+    <string name="mic_permission_needed">Microphone permission is needed for hands-free voice control.</string>
+    <string name="grant_mic_permission">Enable Mic</string>
+    <string name="rerun">Run again</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+
+    <!-- Confirmation Dialog -->
+    <string name="confirm_action_title">Confirm action</string>
+    <string name="confirm_button">Execute</string>
+    <string name="cancel_button">Cancel</string>
+
+    <!-- Routines & Notes -->
+    <string name="tab_routines">Routines</string>
+    <string name="tab_notes">Notes</string>
+    <string name="new_routine">New routine</string>
+    <string name="new_note">New note</string>
+    <string name="empty_routines_title">No voice routines yet</string>
+    <string name="empty_routines_body">Create multi-step shortcuts triggered by a single spoken phrase.</string>
+    <string name="empty_notes_title">No voice notes yet</string>
+    <string name="empty_notes_body">Say “Take a note to buy coffee” or add one manually.</string>
+    <string name="run_now">Run</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+
+    <!-- Activity -->
+    <string name="search_history_placeholder">Search commands or replies…</string>
+    <string name="empty_activity_title">No commands yet</string>
+    <string name="empty_activity_body">Tap the orb on Control and say anything to get started.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_actions">Actions</string>
+    <string name="filter_answers">Answers</string>
+    <string name="filter_failed">Errors</string>
+
+    <!-- Settings -->
+    <string name="settings_title">VoicePilot Settings</string>
+    <string name="setting_speak_replies">Speak responses aloud</string>
+    <string name="setting_speak_replies_desc">Use text-to-speech after each command</string>
+    <string name="setting_auto_listen">Hands-free loop</string>
+    <string name="setting_auto_listen_desc">Listen again automatically after speaking</string>
+    <string name="setting_confirm_sensitive">Confirm calls &amp; messages</string>
+    <string name="setting_confirm_sensitive_desc">Prompt before dialing, texting, or emailing</string>
+    <string name="setting_haptics">Haptic feedback</string>
+    <string name="setting_haptics_desc">Vibrate when listening starts and completes</string>
+    <string name="test_voice">Test voice</string>
+    <string name="clear_history">Clear command history</string>
+    <string name="clear_history_done">Command history cleared</string>
+    <string name="close">Close</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_voice_orb">Voice command microphone button</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_clear_input">Clear command text</string>
+    <string name="cd_toggle_torch">Toggle flashlight</string>
+    <string name="cd_mute_volume">Toggle media mute</string>
+    <string name="cd_rerun_command">Run command again</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_copy_text">Copy text</string>
+    <string name="cd_share_text">Share text</string>
+</resources>

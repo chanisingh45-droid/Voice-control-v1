@@ -1,0 +1,6 @@
+{
+  "name": "VoicePilot",
+  "description": "Voice-controlled Android assistant that understands natural speech and performs real phone actions like flashlight, timers, alarms, volume, calls, messages, app launching, web search, and device settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
